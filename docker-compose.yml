@@ -1,6 +1,16 @@
 version: '3.1'
 
 services:
+  web:
+    image: task_manager:1.0
+    build: .
+    ports:
+      - "3010:3010"
+    environment:  
+      - NODE_ENV=development
+    depends_on:
+      - db
+    restart: always
 
   db:
     image: mysql:5.7
@@ -10,4 +20,4 @@ services:
       MYSQL_ROOT_PASSWORD: secret
       MYSQL_DATABASE: todo
     ports:
-      - 3306:3306
+      - "3306:3306"

@@ -1,6 +1,6 @@
 {
-  "name": "jobtest",
-  "description": "A Vue.js project",
+  "name": "task_manager_client",
+  "description": "client part for task manager project",
   "version": "1.0.0",
   "author": "Ilya Manyahin <1190434+manyahin@users.noreply.github.com>",
   "license": "MIT",
